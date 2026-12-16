@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-uk-electrical-calc"
+version = "1.0.0"
+description = "Reusable Django app with SI/IEC electrical physics validators, form helpers, and zero-external-link template tags (strictly caller-supplied mV/A/m and k constants)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["Django>=4.2"]
+authors = [
+  {name = "London Electrical Distributors (Known by One, LLC)", email = "contact@londonelectricaldistributors.co.uk"}
+]
+keywords = ["django", "electrical", "engineering", "physics", "ohms-law", "power-factor", "voltage-drop", "conduit-fill"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: Django",
+  "Framework :: Django :: 4.2",
+  "Framework :: Django :: 5.0",
+  "Framework :: Django :: 5.1",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://londonelectricaldistributors.co.uk/"
+Documentation = "https://londonelectricaldistributors.co.uk/methodology"
+Repository = "https://github.com/TaroSchenker/django-uk-electrical-calc"
+Issues = "https://github.com/TaroSchenker/django-uk-electrical-calc/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+django_uk_electrical_calc = ["templates/django_uk_electrical_calc/*.html"]

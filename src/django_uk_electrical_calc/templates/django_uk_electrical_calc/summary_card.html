@@ -1,0 +1,13 @@
+<section class="led-physics-card" style="border:1px solid #161d26;background:#faf7f0;color:#10151f;padding:16px;font-family:system-ui,-apple-system,sans-serif;max-width:460px;">
+  <h3 style="margin:0 0 10px 0;color:#0a2850;font-size:16px;border-bottom:2px solid #b3481a;padding-bottom:6px;">
+    Electrical Physics Reference Summary ({{ power.phase|capfirst }} Phase)
+  </h3>
+  <dl style="display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:0;font-size:14px;">
+    <dt>Design Current</dt><dd style="margin:0;font-weight:700;">{{ power.current_a }} A</dd>
+    <dt>Apparent Power</dt><dd style="margin:0;">{{ power.apparent_kva }} kVA</dd>
+    <dt>Reactive Power</dt><dd style="margin:0;">{{ power.reactive_kvar }} kVAr</dd>
+    <dt>Voltage Drop ({{ vdrop.mv_per_a_m }} mV/A/m, {{ vdrop.length_m }} m)</dt>
+    <dd style="margin:0;font-weight:700;">{{ vdrop.drop_v }} V ({{ vdrop.drop_pct }}%)</dd>
+  </dl>
+  <p style="margin:12px 0 0 0;font-size:12px;color:#4f5968;">{{ power.disclaimer }}</p>
+</section>
